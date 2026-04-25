@@ -1,0 +1,115 @@
+     body {
+      background: url("https://thumbs.dreamstime.com/b/vector-illustration-landscape-view-sunset-sunrise-sky-clouds-mountain-peaks-forest-website-background-forest-99083253.jpg");
+      min-height: 100vh;  
+      background-repeat: no-repeat;
+      background-size: cover;
+      backdrop-filter: 6px;
+      /* background: linear-gradient(135deg, #4a90e2, #5fdfdf); */
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+      overflow-x: hidden;
+    }
+    .form-wrapper {
+      width: 100%;
+      max-width: 650px;
+      position: relative;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      border-radius: 25px;
+      padding: 35px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+          position: relative;
+            background: repeating-conic-gradient(from var(--a),#ff2770 0%,#ff2770 5%, transparent 5%,transparent 40%, #ff2770 50%);
+            animation: animate 4s linear infinite;
+            z-index: 1;
+    }
+        @property --a
+        {
+            syntax: '<angle>';
+            inherits: false;
+            initial-value: 0deg;
+        }
+        @keyframes animate {
+            0%{
+                --a: 0deg;
+            }
+            100%{
+                --a: 360deg;
+            }
+        }
+   
+        .glass-card::after{
+            content: '';
+            position: absolute;
+            inset: 8px;
+            background: #2d2d39;
+            border-radius: 15px;
+            border: 8px solid #252536;
+            z-index: -1;
+        }
+    .form-label {
+      color: #fff;
+      font-weight: 600;
+    }
+    .form-control {
+      border-radius: 12px;
+      padding: 12px 15px;
+      border: none;
+    }
+    .form-control:focus {
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.4);
+    }
+    h2 {
+      color: white;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .btn-custom {
+      background: #fff;
+      color: #4a90e2;
+      font-weight: 700;
+      border-radius: 12px;
+      padding: 12px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background: #ececec;
+      transform: scale(1.03);
+    }
+    #Reset1 {
+      color: #b867ff;
+    }
+    .table{
+        overflow: hidden;
+    }
+      .table-scroll {
+        max-height: 200px; /* scroll after 3 rows approx */
+        overflow-y: auto;
+        display: block;
+      }
+      .table-scroll table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .table-scroll thead, 
+      .table-scroll tbody tr {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+        overflow: hidden;
+      }
+      .table-scroll thead {
+        width: calc(100% - 0.6em);
+      }
+      td{
+        word-wrap: break-word;
+        white-space: normal;
+      }
